@@ -1,0 +1,22 @@
+CALIFORNIA GYM - Nadine Meddeb
+===============================
+
+INSTALLATION (XAMPP / WAMP)
+1. Copier le dossier "california_gym" dans  C:\xampp\htdocs\
+2. Démarrer Apache et MySQL depuis XAMPP.
+3. Ouvrir http://localhost/phpmyadmin  ->  onglet "Importer"
+   -> choisir bdcaliforniagym.sql -> Exécuter
+   (la base "bdcaliforniagym" est créée automatiquement)
+4. Ouvrir http://localhost/california_gym/index.html
+
+FICHIERS
+index.html ........ page d'accueil (menu, cadre, calcul IMC, animation)
+presentation.html . texte affiché par défaut dans le cadre
+abo.html ........... formulaire d'ajout d'un abonné  -> ajoutabo.php
+act.php ............ formulaire d'ajout d'une activité -> ajoutact.php
+res.php ............ formulaire de réservation -> ajoutres.php
+plan.php ........... formulaire du planning du jour -> affplan.php
+connexion.php ...... connexion MySQL commune à tous les fichiers PHP
+controles.js ....... toutes les fonctions JavaScript
+style.css .......... toute la mise en forme
+bdcaliforniagym.sql  base de données (tables + contraintes + données)

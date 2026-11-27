@@ -1,0 +1,263 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+header{
+    position: absolute;
+    width: 100%;
+    height: 12%;
+    overflow: hidden;
+    background-color: rgba(215, 215, 218, 0.5);
+}
+header a{
+    padding: 5px 5px 0px 5px;
+    z-index: 10;
+    position: absolute;
+    margin: 15px;
+}
+#body{
+    background-image: url('bcimage.jpg');
+    background-size: 100%;
+    background-position: 0px -50px ;
+}
+header h1{
+    z-index: 1;
+    position: absolute;
+    width: 550px;
+    font-size: xx-large;
+    padding-top: 25px;
+    color: #0d0d0d;
+}
+
+nav{
+    position: absolute  ;
+    top: 12%;
+    width: 20%;
+    height: 70%;
+    background-color: rgba(251, 251, 251, 0);
+}
+main{
+    position: absolute;
+    top: 12%;
+    left: 20%;
+    height: 70%;
+    width: 60%;
+
+}
+aside{
+    position: absolute;
+    top: 12%;
+    right: 0px;
+    width: 20%;
+    height: 70%;
+    background-color: rgba(210, 208, 208, 0.6);
+
+}
+footer{
+    padding-top: 15px;
+    position: fixed;
+    width: 100%;
+    height: 18%;
+    bottom: 0px;
+    color: white;
+    background-color: rgb(0, 0, 0);
+}
+iframe{
+    width: 100%;height: 100%;
+}
+#present{
+    position: absolute;
+    top: 50px;
+    left: 50px;
+    right: 50px;
+    bottom: 50px;
+    background-color: rgba(255, 255, 255, 0.7);
+    z-index: 10;
+}
+#present h1{
+    margin: 20px 0px;
+    text-align: center;
+    font-size: xx-large;
+    color: #0d0d0d;
+}
+#present p{
+    padding: 10px;
+    font-size: x-large;
+    text-align: justify;
+}
+form, #result{
+    padding: 10px;
+    height: 100%;
+    background-color: rgba(238, 238, 238, 0.7);
+}
+.r{
+    display: inline-block;
+    margin: 0px 10px;
+}
+.r2{
+    display: inline-block;
+    margin: 0px 10px;
+    width: 200px;
+}
+#bt input, #btn input{
+    width: 100px;
+    height: 40px;
+    border-radius: 10px;
+    margin: 20px;
+}
+#bt input:hover, #btn input:hover{
+    background-color: rgb(198, 207, 214);
+}
+#bt input:active, #btn input:active{
+    background-color:aqua;
+}
+#taille{
+    width: 70%;
+}
+#t{
+    display: inline-block;
+    width: 10%;
+    margin: 0px 10px;
+}
+#bt,#btn{
+    text-align: center;
+}
+output{
+    font-size: x-large;
+    padding-bottom: 5px;
+}
+label{
+    display: block;
+    font-size: x-large;
+    margin: 10px 0px;
+}
+input[type=radio], input[type=checkbox]{
+    height: 15px;
+    width: 15px;
+}
+input, select{
+    width: 98%;
+    height: 25px;
+    font-size: large;
+    padding: 2px;
+    border: 1px solid black;
+    border-bottom: 3px solid rgb(0, 55, 255);
+}
+select{
+    height: 30px !important;
+}
+nav li{
+    list-style-type: none;
+    margin: 30px;
+    width: 250px;
+}
+#copy{float: left;}
+#power{float: right;}
+a{
+    display: inline-block;
+    width: 200px;
+    text-decoration: none;
+    background-color: gainsboro;
+    text-align: center;
+    font-size:larger;
+    padding: 10px;
+    border-radius: 10px;
+    color: black;
+}
+#footer{
+    font-size: large;
+    color: white;
+    width: 90%;
+    margin: auto;
+}
+span {
+    display: inline-block;
+}
+#imc,#pi,#imc2{
+    font-size: x-large;
+}
+.aff1{
+    margin-left:20px ;
+}
+.aff2{
+    margin-left: 50px;
+}
+.aff3{
+    margin-left: 80px;
+}
+.err{
+    color: red;
+    font-size: x-large;
+    margin-left: 20px;
+    font-weight: bold;
+}
+#h1-annimee {
+    position: absolute;
+    top: 50%;
+    left: 0;
+    transform: translateY(-50%);
+    font-size: 2rem;
+    animation: badallcouleur 10s linear infinite;
+  }
+@keyframes badallcouleur {
+    0% {
+      left: -550px;
+      color: red;
+    }
+    20% {
+      color: orange;
+    }
+    40% {
+      color: yellow;
+    }
+    60% {
+      color: green;
+    }
+    80% {
+      color: blue;
+    }
+    100% {
+      left: 100%;
+      color: purple;
+    }
+  }
+  /*pour les liens*/
+a{
+    transition: background-color 1s;
+}
+a:hover {
+    background-color: dodgerblue;
+} 
+a:active {
+    background-color: darkgrey;
+}
+  /*pour res.php*/
+.zone-groupe {
+    border: 2px dotted blue;
+    padding: 5px;
+    margin: 10px 0;
+}
+
+.legende {
+    width: 150px;
+    text-align: center;
+    font-size: x-large;
+    background-color: rgba(255, 255, 255, 0.7);
+    border-radius: 10px;
+    padding: 5px;
+}
+
+/*pour les pages de résultat (ajoutabo.php, ajoutact.php, ajoutres.php, affplan.php)*/
+#result{
+    font-size: x-large;
+    line-height: 1.6;
+}
+.ok{ color: green; font-weight: bold; }
+.ko{ color: red;   font-weight: bold; }
+
+/*pour res.php : les cases à cocher et leur texte sur la même ligne*/
+.zone-groupe label{
+    display: inline-block;
+    font-size: large;
+    margin: 5px 15px 5px 5px;
+}

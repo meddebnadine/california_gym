@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ajout abonné</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="controles.js"></script>
+</head>
+<body>
+    <form action="ajoutabo.php" method="post" id="abo" onsubmit="return verifabo()" novalidate>
+        <label for="cin">CIN :</label>
+        <input type="text" id="cin" name="cin" maxlength="8" onblur="verifcin()">
+        <span id="errcin" class="err"></span><br>
+
+        <label for="np">Nom et prénom :</label>
+        <input type="text" id="np" name="np" maxlength="50" onblur="verifnp()">
+        <span id="errnp" class="err"></span><br>
+
+        <label>Genre :</label>
+        <input type="radio" name="g" id="g1" value="M" onchange="verifgenre()"><label for="g1" class="r">Homme</label>
+        <input type="radio" name="g" id="g2" value="F" onchange="verifgenre()"><label for="g2" class="r">Femme</label>
+        <span id="errg" class="err"></span><br>
+
+        <label for="dn">Date de naissance</label>
+        <input type="date" id="dn" name="dn" onblur="verifage()">
+        <span id="errdn" class="err"></span><br>
+
+        <label for="tel">Numéro de téléphone</label>
+        <input type="text" id="tel" name="tel" maxlength="8" onblur="veriftel()">
+        <span id="errtel" class="err"></span><br>
+
+        <div id="bt"><input type="submit" value="Valider"><input type="reset" value="Annuler"></div>
+    </form>
+</body>
+</html>

@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>California GYM</title>
+    <script src="controles.js"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body id="body" onload="affrange()">
+    <header>
+        <a href="index.html"><img src="LOGO-CG-1.png" alt="Logo"></a>
+        <h1 id="h1-annimee">California Gym, Enjoy the difference!</h1>
+    </header>
+    <nav>
+        <ul>
+            <li><a href="abo.html" target="c1">Ajout Abonné</a></li>
+            <li><a href="act.php" target="c1">Ajout Activité</a></li>
+            <li><a href="res.php" target="c1">Ajout Réservation</a></li>
+            <li><a href="plan.php" target="c1">Planning</a></li>
+        </ul>
+    </nav>
+    <main>
+        <iframe src="presentation.html" name="c1"></iframe>
+    </main>
+    <aside>
+        <form action="" onsubmit="return false">
+            <label for="age">Age</label>
+            <input type="number" id="age" name="age" min="1" max="120">
+
+            <label for="taille">Taille(cm) :</label>
+            <input type="range" id="taille" name="taille" oninput="affrange()" min="100" max="250">
+            <output id="tr"></output><br>
+
+            <label for="p">Poids(kg) :</label>
+            <input type="text" name="p" id="p">
+
+            <label>Sexe</label>
+            <input type="radio" id="h" name="r" value="H"><label for="h" class="r">Homme</label>
+            <input type="radio" id="f" name="r" value="F"><label for="f" class="r">Femme</label>
+            <div id="btn"><input type="button" value="Calculer" onclick="calcul()"></div>
+
+            <output id="imc"></output><br>
+            <output id="etat"></output><br>
+            <output id="pd"></output>
+        </form>
+    </aside>
+    <footer>
+        <div id="footer">
+            <img src="logo-blanc-1.png" alt="logo"><br>
+            <p>California Gym, The land of fitness, est la Première chaîne de clubs de fitness en Tunisie avec 11 clubs répartis sur le Grand Tunis et Sousse.
+                <br><br>
+                California Gym, Enjoy the difference!</p>
+            <hr><span id="copy">COPYRIGHT © 2019 CALIFORNIA GYM</span>
+            <span id="power">POWERED BY NADINE MEDDEB</span>
+        </div>
+    </footer>
+</body>
+</html>
